@@ -1,0 +1,13 @@
+# Local keys
+id_rsa
+id_rsa.*
+*.pem
+*.key
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Model weights, local dataset lists and generated previews
+checkpoints/
+result/

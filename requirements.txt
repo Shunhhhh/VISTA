@@ -1,0 +1,12 @@
+# VISTA runtime and evaluation dependencies for the Python 3.10.14 reference environment.
+# Install the matching CUDA or CPU PyTorch wheels first (see README).
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.16.0
+opencv-python-headless==4.11.0.86
+Pillow==10.2.0
+tqdm==4.70.1
+scikit-image==0.25.2
+lpips==0.1.4
