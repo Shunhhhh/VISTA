@@ -96,14 +96,16 @@ python tta_per_image.py --data_dir SIDD_Medium_Raw/Data
 python tta_per_image.py --data_dir SIDD_Medium_Raw/Data --denoiser ffdnet --vis_dir result/vista-lite --save_scales checkpoints/SIDD_TTA/tta_scales_lite.pth
 ```
 
-<!-- ## 🎓 Citation
+## 🎓 Citation
 
 ```bibtex
-@inproceedings{vista2027,
-  title     = {{VISTA}: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising},
-  author    = {},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+@misc{xu2026vistavariancestabilizedtesttimeadaptation,
+  title={VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising},
+  author={Mila Xu and Xiaotong Luo and Yuan Gao and Xin Jin and Wenjun Zeng},
+  year={2026},
+  eprint={2612.16073},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.16073},
 }
-``` -->
-
+```
